@@ -1,24 +1,71 @@
-# Fresh project
+# MBTQ Fresh
 
-Your new Fresh project is ready to go. You can follow the Fresh "Getting
-Started" guide here: https://fresh.deno.dev/docs/getting-started
+MBTQ Fresh is a modern Fresh 2.0 starter focused on accessible product surfaces, Deno-native workflows, and framework-agnostic interface ideas that can be adapted beyond the default demo.
 
-### Usage
+## Positioning
 
-Make sure to install Deno:
-https://docs.deno.com/runtime/getting_started/installation
+- **Fresh-first**: built on Fresh 2.0 with file-based routing and islands
+- **Framework-agnostic direction**: the content and UI patterns are intentionally portable to other component-driven stacks
+- **Accessibility-aware**: visual hierarchy, readable contrast, and clean information architecture
+- **Deno-native**: local development and builds run through Deno tasks
 
-Then start the project in development mode:
+## Suggested GitHub metadata
 
-```
+These settings are managed in the GitHub repository UI rather than in this clone.
+
+### Repository description
+
+> Fresh-first, framework-agnostic starter for accessible product interfaces on Deno. Includes a sleek landing page snapshot, SEO-ready app shell, and modern UI foundations for MBTQ experiments.
+
+### Repository topics
+
+- fresh
+- deno
+- preact
+- framework-agnostic
+- accessibility-first
+- seo
+- landing-page
+- ui-starter
+- islands-architecture
+- deno-deploy
+- vite-friendly
+- typescript
+
+## Site metadata implemented in this repo
+
+The app shell includes:
+
+- primary SEO description
+- Open Graph metadata
+- Twitter card metadata
+- robots, author, theme color, and application name tags
+- structured data describing the site as a web application starter
+
+## Local usage
+
+Install Deno, then run:
+
+```sh
 deno task dev
 ```
 
-This will watch the project directory and restart as necessary.
+Other built-in tasks:
 
+```sh
+deno task check
+deno task build
+deno task start
+```
 
-### Clone and deploy
+## Repository structure
 
-Deploy your own version of this example with a couple of clicks
+- `/home/runner/work/fresh/fresh/routes` — Fresh pages and app shell
+- `/home/runner/work/fresh/fresh/islands` — interactive client islands
+- `/home/runner/work/fresh/fresh/components` — shared UI components
+- `/home/runner/work/fresh/fresh/static` — global styles and static assets
 
-[![Deploy on Deno](https://deno.com/button)](https://app.deno.com/new?clone=https://github.com/denoland/examples&path=with-fresh)
+## Notes
+
+- GitHub topics, repository description, homepage URL, and social preview assets must be set in GitHub settings
+- NPM package metadata is not applicable here because this repository does not currently include a `package.json`

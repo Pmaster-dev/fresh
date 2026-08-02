@@ -7,15 +7,18 @@ const stack = [
   },
   {
     label: "Zod 4.4 validation",
-    detail: "Schema-checked edge payloads and environment variables before traffic hits upstream services.",
+    detail:
+      "Schema-checked edge payloads and environment variables before traffic hits upstream services.",
   },
   {
     label: "Deno-native edge services",
-    detail: "Current std/http handlers keep the gateway, auth, and AI services portable across local and Deploy runtimes.",
+    detail:
+      "Current std/http handlers keep the gateway, auth, and AI services portable across local and Deploy runtimes.",
   },
   {
     label: "Deno Deploy",
-    detail: "Global edge regions and instant launches built for viral product moments.",
+    detail:
+      "Global edge regions and instant launches built for viral product moments.",
   },
 ];
 
@@ -23,17 +26,20 @@ const features = [
   {
     eyebrow: "Deaf-first foundations",
     title: "Accessible by default",
-    copy: "Visual hierarchy, high-contrast surfaces, and clear interaction states keep the interface inclusive from day one.",
+    copy:
+      "Visual hierarchy, high-contrast surfaces, and clear interaction states keep the interface inclusive from day one.",
   },
   {
     eyebrow: "Edge service kit",
     title: "Gateway plus focused workers",
-    copy: "A Deno Deploy-ready gateway now routes auth and AI traffic into dedicated edge entrypoints with small, auditable modules.",
+    copy:
+      "A Deno Deploy-ready gateway now routes auth and AI traffic into dedicated edge entrypoints with small, auditable modules.",
   },
   {
     eyebrow: "Scale story",
     title: "Built for launch velocity",
-    copy: "From weekend setup to edge deployment, the repo now carries concrete service entrypoints instead of launch-story copy alone.",
+    copy:
+      "From weekend setup to edge deployment, the repo now carries concrete service entrypoints instead of launch-story copy alone.",
   },
 ];
 
@@ -41,17 +47,20 @@ const launchPlan = [
   {
     day: "Friday PM",
     title: "Wire the edge services",
-    detail: "Run the gateway, auth, and AI entrypoints locally with Deno tasks and lock down payloads with Zod schemas.",
+    detail:
+      "Run the gateway, auth, and AI entrypoints locally with Deno tasks and lock down payloads with Zod schemas.",
   },
   {
     day: "Saturday",
     title: "Connect upstream providers",
-    detail: "Set auth and AI upstream URLs plus CORS settings in Deno Deploy so the edge layer can proxy real services.",
+    detail:
+      "Set auth and AI upstream URLs plus CORS settings in Deno Deploy so the edge layer can proxy real services.",
   },
   {
     day: "Sunday",
     title: "Pressure test the edge",
-    detail: "Load test health endpoints, watch latency, and verify the platform story is ready for public traffic.",
+    detail:
+      "Load test health endpoints, watch latency, and verify the platform story is ready for public traffic.",
   },
 ];
 

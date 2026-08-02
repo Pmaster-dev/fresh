@@ -1,21 +1,28 @@
 # MBTQ Fresh
 
-MBTQ Fresh is a modern Fresh 2.0 starter focused on accessible product surfaces, Deno-native workflows, and framework-agnostic interface ideas that can be adapted beyond the default demo.
+MBTQ Fresh is a modern Fresh 2.0 starter focused on accessible product surfaces,
+Deno-native workflows, and framework-agnostic interface ideas that can be
+adapted beyond the default demo.
 
 ## Positioning
 
 - **Fresh-first**: built on Fresh 2.0 with file-based routing and islands
-- **Framework-agnostic direction**: the content and UI patterns are intentionally portable to other component-driven stacks
-- **Accessibility-aware**: visual hierarchy, readable contrast, and clean information architecture
+- **Framework-agnostic direction**: the content and UI patterns are
+  intentionally portable to other component-driven stacks
+- **Accessibility-aware**: visual hierarchy, readable contrast, and clean
+  information architecture
 - **Deno-native**: local development and builds run through Deno tasks
 
 ## Suggested GitHub metadata
 
-These settings are managed in the GitHub repository UI rather than in this clone.
+These settings are managed in the GitHub repository UI rather than in this
+clone.
 
 ### Repository description
 
-> Fresh-first, framework-agnostic starter for accessible product interfaces on Deno. Includes a sleek landing page snapshot, SEO-ready app shell, and modern UI foundations for MBTQ experiments.
+> Fresh-first, framework-agnostic starter for accessible product interfaces on
+> Deno. Includes a sleek landing page snapshot, SEO-ready app shell, and modern
+> UI foundations for MBTQ experiments.
 
 ### Repository topics
 
@@ -63,11 +70,15 @@ deno task edge:ai
 
 ## Edge services for Deno Deploy
 
-This repo now includes deploy-ready edge entrypoints under `/home/runner/work/fresh/fresh/edge`:
+This repo now includes deploy-ready edge entrypoints under
+`/home/runner/work/fresh/fresh/edge`:
 
-- `/home/runner/work/fresh/fresh/edge/pinksync/mod.ts` — gateway service with `/health`, `/auth/*`, and `/ai/*` routing
-- `/home/runner/work/fresh/fresh/edge/deafauth/mod.ts` — auth proxy with Zod-validated login, signup, and verify payloads
-- `/home/runner/work/fresh/fresh/edge/ai/mod.ts` — AI router with in-memory rate limiting and upstream proxying
+- `/home/runner/work/fresh/fresh/edge/pinksync/mod.ts` — gateway service with
+  `/health`, `/auth/*`, and `/ai/*` routing
+- `/home/runner/work/fresh/fresh/edge/deafauth/mod.ts` — auth proxy with
+  Zod-validated login, signup, and verify payloads
+- `/home/runner/work/fresh/fresh/edge/ai/mod.ts` — AI router with in-memory rate
+  limiting and upstream proxying
 
 ### Environment variables
 
@@ -93,7 +104,9 @@ AI:
 - `RATE_LIMIT_MAX`
 - `RATE_LIMIT_WINDOW_MS`
 
-These services are designed to run locally with the Deno tasks above or as separate Deno Deploy projects wired to real upstream providers via environment variables.
+These services are designed to run locally with the Deno tasks above or as
+separate Deno Deploy projects wired to real upstream providers via environment
+variables.
 
 ## Repository structure
 
@@ -105,5 +118,7 @@ These services are designed to run locally with the Deno tasks above or as separ
 
 ## Notes
 
-- GitHub topics, repository description, homepage URL, and social preview assets must be set in GitHub settings
-- NPM package metadata is not applicable here because this repository does not currently include a `package.json`
+- GitHub topics, repository description, homepage URL, and social preview assets
+  must be set in GitHub settings
+- NPM package metadata is not applicable here because this repository does not
+  currently include a `package.json`

@@ -25,7 +25,8 @@
     "npm:esbuild@0.25.7": "0.25.7",
     "npm:preact-render-to-string@^6.5.11": "6.5.13_preact@10.27.1",
     "npm:preact@^10.27.0": "10.27.1",
-    "npm:preact@^10.27.1": "10.27.1"
+    "npm:preact@^10.27.1": "10.27.1",
+    "npm:zod@^4.4.3": "4.4.3"
   },
   "jsr": {
     "@deno/esbuild-plugin@1.2.0": {
@@ -304,13 +305,18 @@
     },
     "preact@10.27.1": {
       "integrity": "sha512-V79raXEWch/rbqoNc7nT9E4ep7lu+mI3+sBmfRD4i1M73R3WLYcCtdI0ibxGVf4eQL8ZIz2nFacqEC+rmnOORQ=="
+    },
+    "zod@4.4.3": {
+      "integrity": "sha512-ytENFjIJFl2UwYglde2jchW2Hwm4GJFLDiSXWdTrJQBIN9Fcyp7n4DhxJEiWNAJMV1/BqWfW/kkg71UDcHJyTQ=="
     }
   },
   "workspace": {
     "dependencies": [
       "jsr:@fresh/core@^2.0.0-alpha.60",
+      "jsr:@std/http@^1.1.2",
       "npm:@preact/signals@^2.3.1",
-      "npm:preact@^10.27.1"
+      "npm:preact@^10.27.1",
+      "npm:zod@^4.4.3"
     ]
   }
 }

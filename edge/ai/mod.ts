@@ -33,7 +33,7 @@ function isRateLimited(clientId: string) {
 }
 
 serve(
-  async (req) => {
+  (req) => {
     const corsResponse = handleCors(req, env.CORS_ALLOW_ORIGIN);
     if (corsResponse) return corsResponse;
 
@@ -73,12 +73,20 @@ serve(
           error: "Rate limit exceeded",
           retryAfterMs: env.RATE_LIMIT_WINDOW_MS,
         },
-        { status: 429, headers: { "retry-after": `${env.RATE_LIMIT_WINDOW_MS / 1000}` } },
+        {
+          status: 429,
+          headers: { "retry-after": `${env.RATE_LIMIT_WINDOW_MS / 1000}` },
+        },
         env.CORS_ALLOW_ORIGIN,
       );
     }
 
-    return proxyRequest(req, env.AI_UPSTREAM_URL, pathname, env.CORS_ALLOW_ORIGIN);
+    return proxyRequest(
+      req,
+      env.AI_UPSTREAM_URL,
+      pathname,
+      env.CORS_ALLOW_ORIGIN,
+    );
   },
   { port: env.PORT },
 );

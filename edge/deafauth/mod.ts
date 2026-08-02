@@ -45,13 +45,22 @@ serve(
     }
 
     if (pathname === "/auth/verify" && req.method === "POST") {
-      const authHeader = req.headers.get("authorization")?.replace(/^Bearer\s+/i, "");
+      const authHeader = req.headers.get("authorization")?.replace(
+        /^Bearer\s+/i,
+        "",
+      );
       const parsedBody = verifySchema.safeParse({
-        token: authHeader ?? await req.clone().json().then((body) => body?.token).catch(() => undefined),
+        token: authHeader ??
+          await req.clone().json().then((body) => body?.token).catch(() =>
+            undefined
+          ),
       });
       if (!parsedBody.success) {
         return json(
-          { error: "Invalid verify payload", issues: parsedBody.error.flatten() },
+          {
+            error: "Invalid verify payload",
+            issues: parsedBody.error.flatten(),
+          },
           { status: 400 },
           env.CORS_ALLOW_ORIGIN,
         );
@@ -59,10 +68,15 @@ serve(
     }
 
     if (pathname === "/auth/login" && req.method === "POST") {
-      const parsedBody = loginSchema.safeParse(await req.clone().json().catch(() => ({})));
+      const parsedBody = loginSchema.safeParse(
+        await req.clone().json().catch(() => ({})),
+      );
       if (!parsedBody.success) {
         return json(
-          { error: "Invalid login payload", issues: parsedBody.error.flatten() },
+          {
+            error: "Invalid login payload",
+            issues: parsedBody.error.flatten(),
+          },
           { status: 400 },
           env.CORS_ALLOW_ORIGIN,
         );
@@ -70,10 +84,15 @@ serve(
     }
 
     if (pathname === "/auth/signup" && req.method === "POST") {
-      const parsedBody = signupSchema.safeParse(await req.clone().json().catch(() => ({})));
+      const parsedBody = signupSchema.safeParse(
+        await req.clone().json().catch(() => ({})),
+      );
       if (!parsedBody.success) {
         return json(
-          { error: "Invalid signup payload", issues: parsedBody.error.flatten() },
+          {
+            error: "Invalid signup payload",
+            issues: parsedBody.error.flatten(),
+          },
           { status: 400 },
           env.CORS_ALLOW_ORIGIN,
         );

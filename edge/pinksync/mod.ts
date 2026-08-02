@@ -6,7 +6,7 @@ import { proxyRequest } from "../shared/proxy.ts";
 const env = loadEnv(gatewayEnvSchema);
 
 serve(
-  async (req) => {
+  (req) => {
     const corsResponse = handleCors(req, env.CORS_ALLOW_ORIGIN);
     if (corsResponse) return corsResponse;
 
@@ -30,11 +30,21 @@ serve(
     }
 
     if (pathname.startsWith("/auth/")) {
-      return proxyRequest(req, env.AUTH_SERVICE_URL, pathname, env.CORS_ALLOW_ORIGIN);
+      return proxyRequest(
+        req,
+        env.AUTH_SERVICE_URL,
+        pathname,
+        env.CORS_ALLOW_ORIGIN,
+      );
     }
 
     if (pathname.startsWith("/ai/")) {
-      return proxyRequest(req, env.AI_SERVICE_URL, pathname, env.CORS_ALLOW_ORIGIN);
+      return proxyRequest(
+        req,
+        env.AI_SERVICE_URL,
+        pathname,
+        env.CORS_ALLOW_ORIGIN,
+      );
     }
 
     return new Response(

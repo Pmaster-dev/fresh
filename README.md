@@ -56,13 +56,51 @@ Other built-in tasks:
 deno task check
 deno task build
 deno task start
+deno task edge:gateway
+deno task edge:auth
+deno task edge:ai
 ```
+
+## Edge services for Deno Deploy
+
+This repo now includes deploy-ready edge entrypoints under `/home/runner/work/fresh/fresh/edge`:
+
+- `/home/runner/work/fresh/fresh/edge/pinksync/mod.ts` — gateway service with `/health`, `/auth/*`, and `/ai/*` routing
+- `/home/runner/work/fresh/fresh/edge/deafauth/mod.ts` — auth proxy with Zod-validated login, signup, and verify payloads
+- `/home/runner/work/fresh/fresh/edge/ai/mod.ts` — AI router with in-memory rate limiting and upstream proxying
+
+### Environment variables
+
+Shared:
+
+- `PORT`
+- `SERVICE_NAME`
+- `CORS_ALLOW_ORIGIN`
+
+Gateway:
+
+- `AUTH_SERVICE_URL`
+- `AI_SERVICE_URL`
+- `DENO_REGION` (optional display/diagnostic hint)
+
+Auth:
+
+- `AUTH_UPSTREAM_URL`
+
+AI:
+
+- `AI_UPSTREAM_URL`
+- `RATE_LIMIT_MAX`
+- `RATE_LIMIT_WINDOW_MS`
+
+These services are designed to run locally with the Deno tasks above or as separate Deno Deploy projects wired to real upstream providers via environment variables.
 
 ## Repository structure
 
 - `/home/runner/work/fresh/fresh/routes` — Fresh pages and app shell
 - `/home/runner/work/fresh/fresh/islands` — interactive client islands
 - `/home/runner/work/fresh/fresh/components` — shared UI components
+- `/home/runner/work/fresh/fresh/edge` — Deno Deploy-oriented edge services
 - `/home/runner/work/fresh/fresh/static` — global styles and static assets
 
 ## Notes

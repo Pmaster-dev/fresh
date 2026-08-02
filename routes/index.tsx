@@ -2,16 +2,16 @@ import { define } from "../utils.ts";
 
 const stack = [
   {
-    label: "Fresh 2.0 beta",
-    detail: "Express-style routing, islands, and modern DX without leaving Deno.",
+    label: "Fresh 2.0",
+    detail: "File-based routes, islands, and modern DX without leaving Deno.",
   },
   {
-    label: "Optional Vite layer",
-    detail: "HMR and plugin ecosystem when you want faster UI iteration loops.",
+    label: "Zod 4.4 validation",
+    detail: "Schema-checked edge payloads and environment variables before traffic hits upstream services.",
   },
   {
-    label: "Deno 2.3 runtime",
-    detail: "Native TypeScript, zero config ergonomics, and edge-ready performance.",
+    label: "Deno-native edge services",
+    detail: "Current std/http handlers keep the gateway, auth, and AI services portable across local and Deploy runtimes.",
   },
   {
     label: "Deno Deploy",
@@ -26,27 +26,27 @@ const features = [
     copy: "Visual hierarchy, high-contrast surfaces, and clear interaction states keep the interface inclusive from day one.",
   },
   {
-    eyebrow: "MBTQ product system",
-    title: "Sleek control center",
-    copy: "A cleaner landing page organizes launch priorities, platform pillars, and deployment steps into one polished snapshot.",
+    eyebrow: "Edge service kit",
+    title: "Gateway plus focused workers",
+    copy: "A Deno Deploy-ready gateway now routes auth and AI traffic into dedicated edge entrypoints with small, auditable modules.",
   },
   {
     eyebrow: "Scale story",
     title: "Built for launch velocity",
-    copy: "From weekend setup to edge deployment, the interface now presents the path to millions with modern product framing.",
+    copy: "From weekend setup to edge deployment, the repo now carries concrete service entrypoints instead of launch-story copy alone.",
   },
 ];
 
 const launchPlan = [
   {
     day: "Friday PM",
-    title: "Initialize the app",
-    detail: "Stand up a Fresh 2.0 workspace, enable Vite for HMR, and start shaping routes, islands, and components.",
+    title: "Wire the edge services",
+    detail: "Run the gateway, auth, and AI entrypoints locally with Deno tasks and lock down payloads with Zod schemas.",
   },
   {
     day: "Saturday",
-    title: "Ship to Deno Deploy",
-    detail: "Connect the repository, add environment variables, and publish a globally distributed production snapshot.",
+    title: "Connect upstream providers",
+    detail: "Set auth and AI upstream URLs plus CORS settings in Deno Deploy so the edge layer can proxy real services.",
   },
   {
     day: "Sunday",
@@ -57,9 +57,9 @@ const launchPlan = [
 
 const metrics = [
   { value: "35", label: "edge regions" },
-  { value: "0ms*", label: "cold-start ambition" },
-  { value: "2.0", label: "Fresh beta momentum" },
-  { value: "∞", label: "room to grow" },
+  { value: "3", label: "edge services" },
+  { value: "4.4", label: "Zod major" },
+  { value: "∞", label: "scale story" },
 ];
 
 export default define.page(function Home(ctx) {
@@ -73,8 +73,8 @@ export default define.page(function Home(ctx) {
 
         <div class="hero__content">
           <div class="hero__copy">
-            <p class="eyebrow">MBTQ Fresh 2.0 + Deno Deploy</p>
-            <h1>Modern interface. Sleek snapshot. Ready to scale.</h1>
+            <p class="eyebrow">MBTQ Fresh + Deno Deploy edge stack</p>
+            <h1>Modern interface. Real edge entrypoints. Ready to scale.</h1>
             <p class="hero__lede">
               A cleaned-up Fresh experience that reframes the starter into a
               polished launch surface for Deaf-first, accessibility-aware,
@@ -93,11 +93,12 @@ export default define.page(function Home(ctx) {
 
           <aside class="hero__panel" aria-label="Platform snapshot">
             <div class="hero__panel-card">
-              <span class="panel-kicker">December 2024 update</span>
-              <h2>Fresh 2.0 beta with optional Vite workflow</h2>
+              <span class="panel-kicker">August 2026 update</span>
+              <h2>Fresh UI plus deploy-ready auth, gateway, and AI edges</h2>
               <p>
-                HMR, Deno-native tooling, and edge deployment now sit in a
-                single product story instead of the default counter demo.
+                The starter now ships concrete Deno-native service entrypoints,
+                current std/http primitives, and Zod-backed validation for the
+                launch weekend path.
               </p>
             </div>
 
